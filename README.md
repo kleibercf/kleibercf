@@ -52,11 +52,12 @@ Desenvolvi uma central web para organizar o estoque por filial, da identificaç�
 - **Balanço de Estoque** — contagem por rua e prateleira, consolidação de rodadas, filtros de acompanhamento e exportação em CSV para o ERP Solution.
 - **Etiquetas QR** — geração a partir de CSV, com modelo A4 e layouts personalizados que podem ser salvos por nome. A prévia mostra as medidas da página e das etiquetas e oferece uma folha de teste para conferir o alinhamento.
 - **Entregas** — registro de retiradas e entregas a partir de requisições e DANFEs em PDF, com coleta de assinatura, histórico e impressão em lote.
-- **Central de Usuários** — administração de contas e perfis, com permissões por módulo, tela e filial.
+- **Central de Usuários** — administração de contas e perfis, com permissões por módulo, tela e filial. Cada usuário pode atualizar seu nome e sua senha na aba Minha conta.
 
 Atuei na arquitetura e no desenvolvimento da interface, da API da aplicação, dos fluxos de estoque e do processamento dos documentos.
 
-**Versão** — 1.4.2  
+**Versão** — 1.4.3
+
 **Tecnologias** — Node.js, SQLite, JavaScript, HTML, CSS e Python para processamento de PDFs.
 
 #### Demonstração do estoque com dados fictícios
@@ -73,9 +74,17 @@ Atuei na arquitetura e no desenvolvimento da interface, da API da aplicação, d
 
 ![Painel do balanço com oito itens consolidados, seis conformes e dois divergentes](imagens/sistema-de-estoque/dashboard-do-balanco.png)
 
-**Etiquetas QR** — exemplo da prévia A4 com códigos, descrições e posições dos itens.
+**Etiquetas QR com régua** — na versão 1.4.2, a prévia mostra as dimensões da página e de cada etiqueta junto à folha.
 
-![Oito etiquetas de demonstração com QR, identificação do produto e alocação](imagens/sistema-de-estoque/etiquetas-qr.png)
+![Prévia da versão 1.4.2 com quatro etiquetas fictícias e réguas de largura e altura alinhadas à folha](imagens/sistema-de-estoque/etiquetas-qr.png)
+
+**Entregas** — na versão 1.4.2, o painel filtra requisições e notas fiscais, exibe o progresso de entrega e reúne a importação de PDFs e a impressão em lote.
+
+![Tela de Entregas da versão 1.4.2 com três requisições fictícias e situações de entrega](imagens/sistema-de-estoque/entregas.png)
+
+**Central de Usuários** — na versão 1.4.2, a listagem reúne perfis, filiais e situação das contas, com ações individuais e em lote.
+
+![Central de Usuários da versão 1.4.2 com quatro contas de demonstração, perfis e filiais](imagens/sistema-de-estoque/central-de-usuarios.png)
 
 **Relatório de contagem** — o relatório gerado após a aprovação compara as quantidades contadas com os saldos do sistema e destaca as diferenças.
 

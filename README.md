@@ -46,49 +46,60 @@ Atuei na arquitetura e no desenvolvimento da aplicação, da interface à persis
 
 ### Sistema de Estoque
 
-Desenvolvi uma central web para organizar o estoque por filial, da identificação dos itens à conferência dos saldos e ao registro de entregas.
+Desenvolvi uma central web para organizar o estoque por unidade, da identificação dos itens à conferência dos saldos e ao registro de entregas.
 
 - **Contagem Diária** — importação de listas em CSV, contagem cega com leitura de QR e aprovação, com recontagem dos itens divergentes.
 - **Balanço de Estoque** — contagem por rua e prateleira, consolidação de rodadas, filtros de acompanhamento e exportação em CSV para o ERP Solution.
-- **Etiquetas QR** — geração a partir de CSV, com modelo A4 e layouts personalizados que podem ser salvos por nome. A prévia mostra as medidas da página e das etiquetas e oferece uma folha de teste para conferir o alinhamento.
+- **Etiquetas QR** — geração a partir de CSV, com modelo A4 e layouts personalizáveis. A prévia mostra as medidas da página e das etiquetas e oferece uma folha para teste de alinhamento.
 - **Entregas** — registro de retiradas e entregas a partir de requisições e DANFEs em PDF, com coleta de assinatura, histórico e impressão em lote.
-- **Central de Usuários** — administração de contas e perfis, com permissões por módulo, tela e filial. Cada usuário pode atualizar seu nome e sua senha na aba Minha conta.
+- **Central de Usuários** — permissões por módulo, unidade e perfil, inclusive para Etiquetas QR. O cadastro começa recolhido e a mesma matriz pode ser editada de duas formas, por módulo ou por unidade.
+- **Minha conta** — alteração de nome, senha e aparência. O modo escuro tem prévia imediata e a preferência salva acompanha a conta nas telas do sistema.
 
-Atuei na arquitetura e no desenvolvimento da interface, da API da aplicação, dos fluxos de estoque e do processamento dos documentos.
+Atuei na arquitetura e no desenvolvimento da interface, dos fluxos de estoque, dos controles de acesso e do processamento dos documentos.
 
-**Versão** — 1.4.3
+**Versão** — 1.6.0
 
 **Tecnologias** — Node.js, SQLite, JavaScript, HTML, CSS e Python para processamento de PDFs.
 
 #### Demonstração do estoque com dados fictícios
 
-**Central de operações** — visão dos módulos de inventário na versão inicial.
+**Central de operações** — apresenta os módulos disponíveis para a conta autenticada.
 
-![Central de operações com Contagem Diária, Balanço de Estoque e Etiquetas QR](imagens/sistema-de-estoque/central-de-operacoes.png)
+![Central de operações com os cinco módulos habilitados para a conta de demonstração](imagens/sistema-de-estoque/central-de-operacoes.png)
 
 **Contagem Diária** — o estoquista registra as quantidades após identificar os produtos pelo QR. O saldo de referência fica oculto durante a coleta.
 
-![Contagem cega em andamento, com quatro produtos contados e dois pendentes](imagens/sistema-de-estoque/contagem-diaria.png)
+![Contagem cega com quatro produtos contados e dois pendentes](imagens/sistema-de-estoque/contagem-diaria.png)
 
 **Balanço de Estoque** — o painel mostra a proporção de itens conformes e divergentes, com filtros por balanço, linha de produto, funcionário, rua e alocação.
 
-![Painel do balanço com oito itens consolidados, seis conformes e dois divergentes](imagens/sistema-de-estoque/dashboard-do-balanco.png)
+![Painel do balanço fictício com oito itens consolidados, seis conformes e dois divergentes](imagens/sistema-de-estoque/dashboard-do-balanco.png)
 
-**Etiquetas QR com régua** — na versão 1.4.2, a prévia mostra as dimensões da página e de cada etiqueta junto à folha.
+**Etiquetas QR com régua** — a prévia mostra as dimensões da página e de cada etiqueta junto à folha.
 
-![Prévia da versão 1.4.2 com quatro etiquetas fictícias e réguas de largura e altura alinhadas à folha](imagens/sistema-de-estoque/etiquetas-qr.png)
+![Prévia de etiquetas fictícias com réguas de largura e altura alinhadas à folha](imagens/sistema-de-estoque/etiquetas-qr.png)
 
-**Entregas** — na versão 1.4.2, o painel filtra requisições e notas fiscais, exibe o progresso de entrega e reúne a importação de PDFs e a impressão em lote.
+**Entregas** — o painel filtra requisições e notas fiscais, exibe o progresso de entrega e reúne a importação de PDFs e a impressão em lote.
 
-![Tela de Entregas da versão 1.4.2 com três requisições fictícias e situações de entrega](imagens/sistema-de-estoque/entregas.png)
+![Tela de Entregas com três requisições fictícias e progresso dos itens](imagens/sistema-de-estoque/entregas.png)
 
-**Central de Usuários** — na versão 1.4.2, a listagem reúne perfis, filiais e situação das contas, com ações individuais e em lote.
+**Central de Usuários** — a listagem reúne as unidades autorizadas e a situação das contas, com gestão individual e em lote.
 
-![Central de Usuários da versão 1.4.2 com quatro contas de demonstração, perfis e filiais](imagens/sistema-de-estoque/central-de-usuarios.png)
+![Central de Usuários com quatro contas fictícias e cadastro recolhido](imagens/sistema-de-estoque/central-de-usuarios.png)
+
+A matriz **Por módulo** compara as permissões lado a lado entre as unidades. A visão **Por unidade** reúne todos os módulos de uma unidade selecionada.
+
+![Matriz de permissões por módulo, incluindo Etiquetas QR](imagens/sistema-de-estoque/permissoes-por-modulo.png)
+
+![Matriz de permissões com os módulos da unidade selecionada](imagens/sistema-de-estoque/permissoes-por-unidade.png)
+
+**Aparência** — cada usuário pode experimentar o modo escuro e salvar sua preferência em Minha conta.
+
+![Modo escuro da versão 1.6.0 na aba Minha conta](imagens/sistema-de-estoque/aparencia-escura.png)
 
 **Relatório de contagem** — o relatório gerado após a aprovação compara as quantidades contadas com os saldos do sistema e destaca as diferenças.
 
-![Relatório gerado pelo sistema para uma contagem aprovada de seis itens, com duas divergências](imagens/sistema-de-estoque/relatorio-de-contagem.png)
+![Relatório gerado para uma contagem fictícia de seis itens, com duas divergências](imagens/sistema-de-estoque/relatorio-de-contagem.png)
 
 ### Gerenciador de Discos
 

@@ -46,19 +46,22 @@ Atuei na arquitetura e no desenvolvimento da aplicação, da interface à persis
 
 ### Sistema de Estoque
 
-Desenvolvi uma central web para organizar o inventário por filial, da identificação dos produtos à conferência dos saldos.
+Desenvolvi uma central web para organizar o estoque por filial, da identificação dos itens à conferência dos saldos e ao registro de entregas.
 
-- **Contagem Diária** — importação de listas em CSV, contagem cega com leitura de QR e aprovação dos resultados. Quando há divergências, o responsável pode solicitar a recontagem apenas dos itens afetados.
-- **Balanço de Estoque** — contagem por rua e prateleira, consolidação das rodadas e exportação em CSV para o ERP Solution.
-- **Etiquetas QR** — geração de folhas A4 a partir de CSV, com código, identificação e alocação do produto.
+- **Contagem Diária** — importação de listas em CSV, contagem cega com leitura de QR e aprovação, com recontagem dos itens divergentes.
+- **Balanço de Estoque** — contagem por rua e prateleira, consolidação de rodadas, filtros de acompanhamento e exportação em CSV para o ERP Solution.
+- **Etiquetas QR** — geração a partir de CSV, com modelo A4 e layouts personalizados que podem ser salvos por nome. A prévia mostra as medidas da página e das etiquetas e oferece uma folha de teste para conferir o alinhamento.
+- **Entregas** — registro de retiradas e entregas a partir de requisições e DANFEs em PDF, com coleta de assinatura, histórico e impressão em lote.
+- **Central de Usuários** — administração de contas e perfis, com permissões por módulo, tela e filial.
 
-Atuei na arquitetura e no desenvolvimento da interface, da API e dos fluxos de contagem e aprovação.
+Atuei na arquitetura e no desenvolvimento da interface, da API da aplicação, dos fluxos de estoque e do processamento dos documentos.
 
-**Tecnologias** — Node.js, SQLite, JavaScript, HTML e CSS.
+**Versão** — 1.4.2  
+**Tecnologias** — Node.js, SQLite, JavaScript, HTML, CSS e Python para processamento de PDFs.
 
 #### Demonstração do estoque com dados fictícios
 
-**Central de operações** — acesso aos três módulos do sistema.
+**Central de operações** — visão dos módulos de inventário na versão inicial.
 
 ![Central de operações com Contagem Diária, Balanço de Estoque e Etiquetas QR](imagens/sistema-de-estoque/central-de-operacoes.png)
 
@@ -70,7 +73,7 @@ Atuei na arquitetura e no desenvolvimento da interface, da API e dos fluxos de c
 
 ![Painel do balanço com oito itens consolidados, seis conformes e dois divergentes](imagens/sistema-de-estoque/dashboard-do-balanco.png)
 
-**Etiquetas QR** — prévia da folha A4 com os códigos, as descrições e as posições dos itens.
+**Etiquetas QR** — exemplo da prévia A4 com códigos, descrições e posições dos itens.
 
 ![Oito etiquetas de demonstração com QR, identificação do produto e alocação](imagens/sistema-de-estoque/etiquetas-qr.png)
 

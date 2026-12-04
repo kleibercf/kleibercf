@@ -51,13 +51,13 @@ Desenvolvi uma central web para organizar o estoque por unidade, da identificaç
 - **Contagem Diária** — importação de listas em CSV, contagem cega com leitura de QR e aprovação, com recontagem dos itens divergentes.
 - **Balanço de Estoque** — contagem por rua e prateleira, consolidação de rodadas, filtros de acompanhamento e exportação em CSV para o ERP Solution.
 - **Etiquetas QR** — geração a partir de CSV, com modelo A4 e layouts personalizáveis. A prévia mostra as medidas da página e das etiquetas e oferece uma folha para teste de alinhamento.
-- **Entregas** — registro de retiradas e entregas a partir de requisições e DANFEs em PDF, com assinatura, impressão em lote e histórico de notas excluídas.
-- **Central de Usuários** — permite vincular perfis às contas e definir o acesso operacional por unidade. O Administrador tem acesso total. Em Entregas, a exclusão de DANFEs e a consulta ao histórico são permissões do perfil.
+- **Entregas** — registro de retiradas e entregas a partir de requisições e DANFEs em PDF, com assinatura, impressão em lote e histórico de notas excluídas. A consulta e a impressão da via assinada do DANFE têm permissões próprias.
+- **Central de Usuários** — atribui um perfil por módulo e define as unidades autorizadas. O Administrador tem acesso total. A exclusão de DANFEs e a consulta ao histórico são permissões do perfil de Entregas.
 - **Minha conta** — alteração de nome, senha e aparência. O modo escuro tem prévia imediata e a preferência salva acompanha a conta nas telas do sistema.
 
 Atuei na arquitetura e no desenvolvimento da interface, dos fluxos de estoque, dos controles de acesso e do processamento dos documentos.
 
-**Versão** — 1.6.5
+**Versão** — 1.7.0
 
 **Tecnologias** — Node.js, SQLite, JavaScript, HTML, CSS e Python para processamento de PDFs.
 
@@ -83,19 +83,21 @@ Atuei na arquitetura e no desenvolvimento da interface, dos fluxos de estoque, d
 
 ![Tela de Entregas com três requisições fictícias e progresso dos itens](imagens/sistema-de-estoque/entregas.png)
 
-**Central de Usuários** — a listagem reúne o perfil de cada conta, suas unidades autorizadas e a situação de acesso.
+**Central de Usuários** — em **Perfis**, marque as ações liberadas para cada módulo. Em **Usuários → Editar**, selecione um perfil por módulo, marque as unidades autorizadas e salve.
 
-![Central de Usuários com quatro contas fictícias e cadastro recolhido](imagens/sistema-de-estoque/central-de-usuarios.png)
+![Central de Usuários da versão 1.7.0 com três contas fictícias, seus perfis e as unidades autorizadas](imagens/sistema-de-estoque/central-de-usuarios.png)
 
-Na edição de uma conta, a matriz **Por módulo** compara os acessos operacionais entre unidades. A visão **Por unidade** reúne os módulos da unidade selecionada.
+Na conta de demonstração abaixo, Mariana é **Aprovador** na Contagem Diária e **Financeiro** em Entregas. O Balanço de Estoque fica como **Sem acesso**.
 
-![Matriz de permissões por módulo, incluindo Etiquetas QR](imagens/sistema-de-estoque/permissoes-por-modulo.png)
+![Edição de conta com seletores de perfil para quatro módulos, unidades marcadas e botão Salvar alterações](imagens/sistema-de-estoque/perfis-por-modulo.png)
 
-![Matriz de permissões com os módulos da unidade selecionada](imagens/sistema-de-estoque/permissoes-por-unidade.png)
+**Financeiro** — pode importar DANFEs, localizar notas assinadas e imprimir a via assinada.
 
-**Perfis de acesso** — a aba Perfis reúne as permissões de Entregas. Na demonstração, um perfil fictício pode excluir notas importadas e consultar o histórico das exclusões.
+![Tela do perfil Financeiro com Importar DANFE e Imprimir DANFE assinada em três notas fictícias](imagens/sistema-de-estoque/danfes-assinadas-financeiro.png)
 
-![Perfil fictício de Entregas com permissões para excluir e consultar notas excluídas](imagens/sistema-de-estoque/perfis-de-acesso.png)
+**Vendedor** — pode consultar o PDF assinado e imprimi-lo nas unidades autorizadas.
+
+![Tela do perfil Vendedor com Consultar PDF e Imprimir DANFE assinada em três notas fictícias](imagens/sistema-de-estoque/danfes-assinadas-vendedor.png)
 
 **Aparência** — cada usuário pode experimentar o modo escuro e salvar sua preferência em Minha conta.
 

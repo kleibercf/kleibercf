@@ -64,29 +64,39 @@ Atuei na arquitetura e no desenvolvimento da interface, dos fluxos de estoque, d
 
 #### Demonstração do estoque com dados fictícios
 
+Cada recorte destaca os campos principais para leitura no celular. Toque no recorte ou em **Abrir imagem em tamanho original** para ver a tela completa.
+
 **Central de operações** — apresenta os módulos disponíveis para a conta autenticada.
 
-![Central de operações com os cinco módulos habilitados para a conta de demonstração](imagens/sistema-de-estoque/central-de-operacoes.png)
+[![Cinco atalhos da central de operações na conta de demonstração](imagens/sistema-de-estoque/central-de-operacoes-recorte.jpg)](https://raw.githubusercontent.com/kleibercf/kleibercf/main/imagens/sistema-de-estoque/central-de-operacoes.png)
+
+[Abrir imagem em tamanho original](https://raw.githubusercontent.com/kleibercf/kleibercf/main/imagens/sistema-de-estoque/central-de-operacoes.png)
 
 **Contagem Diária** — o estoquista registra as quantidades após identificar os produtos pelo QR. O saldo de referência fica oculto durante a coleta.
 
-![Contagem cega com quatro produtos contados e dois pendentes](imagens/sistema-de-estoque/contagem-diaria.png)
+[![Progresso da contagem cega com quatro produtos contados, dois pendentes e a ação de ler QR](imagens/sistema-de-estoque/contagem-diaria-recorte.jpg)](https://raw.githubusercontent.com/kleibercf/kleibercf/main/imagens/sistema-de-estoque/contagem-diaria.png)
+
+[Abrir imagem em tamanho original](https://raw.githubusercontent.com/kleibercf/kleibercf/main/imagens/sistema-de-estoque/contagem-diaria.png)
 
 **Balanço de Estoque** — o painel mostra a proporção de itens conformes e divergentes, com filtros por balanço, linha de produto, funcionário, rua e alocação.
 
-![Painel do balanço fictício com oito itens consolidados, seis conformes e dois divergentes](imagens/sistema-de-estoque/dashboard-do-balanco.png)
+[![Gráfico do balanço fictício com seis itens conformes, dois divergentes e assertividade de 75%](imagens/sistema-de-estoque/dashboard-do-balanco-recorte.jpg)](https://raw.githubusercontent.com/kleibercf/kleibercf/main/imagens/sistema-de-estoque/dashboard-do-balanco.png)
+
+[Abrir imagem em tamanho original](https://raw.githubusercontent.com/kleibercf/kleibercf/main/imagens/sistema-de-estoque/dashboard-do-balanco.png)
 
 **Etiquetas QR com régua** — a prévia mostra as dimensões da página e de cada etiqueta junto à folha.
 
-![Prévia de etiquetas fictícias com réguas de largura e altura alinhadas à folha](imagens/sistema-de-estoque/etiquetas-qr.png)
+[![Régua da folha A4 com as dimensões da página e das etiquetas QR, seguida de exemplos de etiquetas](imagens/sistema-de-estoque/etiquetas-qr-recorte.jpg)](https://raw.githubusercontent.com/kleibercf/kleibercf/main/imagens/sistema-de-estoque/etiquetas-qr.png)
+
+[Abrir imagem em tamanho original](https://raw.githubusercontent.com/kleibercf/kleibercf/main/imagens/sistema-de-estoque/etiquetas-qr.png)
 
 **Entregas** — o painel filtra requisições e notas fiscais, exibe o progresso de entrega e reúne a importação de PDFs e a impressão em lote.
 
-![Tela de Entregas com três requisições fictícias e progresso dos itens](imagens/sistema-de-estoque/entregas.png)
+[![Três requisições fictícias com quantidades entregues e situação de cada entrega](imagens/sistema-de-estoque/entregas-recorte.jpg)](https://raw.githubusercontent.com/kleibercf/kleibercf/main/imagens/sistema-de-estoque/entregas.png)
+
+[Abrir imagem em tamanho original](https://raw.githubusercontent.com/kleibercf/kleibercf/main/imagens/sistema-de-estoque/entregas.png)
 
 ##### Pré-Entrega Técnica em várias unidades
-
-Os recortes destacam os campos do checklist para leitura no celular. Toque no recorte ou no link abaixo para abrir a imagem completa.
 
 1. Em **Itens do checklist**, abra o modelo da **Agrointer Matriz** e adicione o item fictício **Validar número de série / chassi** ao grupo **Identificação do equipamento**. Marque **Agrointer Uberaba** e **Agromonta** em **Salvar novos itens também em** e use **Salvar modelo**.
 
@@ -109,27 +119,39 @@ Os recortes destacam os campos do checklist para leitura no celular. Toque no re
 
 **Central de Usuários** — em **Perfis**, marque as ações liberadas para cada módulo. Em **Usuários → Editar**, selecione um perfil por módulo, marque as unidades autorizadas e salve.
 
-![Central de Usuários da versão 1.7.0 com três contas fictícias, seus perfis e as unidades autorizadas](imagens/sistema-de-estoque/central-de-usuarios.png)
+[![Perfis por módulo e unidades autorizadas nas três contas fictícias da Central de Usuários](imagens/sistema-de-estoque/central-de-usuarios-recorte.jpg)](https://raw.githubusercontent.com/kleibercf/kleibercf/main/imagens/sistema-de-estoque/central-de-usuarios.png)
+
+[Abrir imagem em tamanho original](https://raw.githubusercontent.com/kleibercf/kleibercf/main/imagens/sistema-de-estoque/central-de-usuarios.png)
 
 Na conta de demonstração abaixo, Mariana é **Aprovador** na Contagem Diária e **Financeiro** em Entregas. O Balanço de Estoque fica como **Sem acesso**.
 
-![Edição de conta com seletores de perfil para quatro módulos, unidades marcadas e botão Salvar alterações](imagens/sistema-de-estoque/perfis-por-modulo.png)
+[![Seleção dos perfis Aprovador e Financeiro com as respectivas unidades autorizadas](imagens/sistema-de-estoque/perfis-por-modulo-recorte.jpg)](https://raw.githubusercontent.com/kleibercf/kleibercf/main/imagens/sistema-de-estoque/perfis-por-modulo.png)
+
+[Abrir imagem em tamanho original](https://raw.githubusercontent.com/kleibercf/kleibercf/main/imagens/sistema-de-estoque/perfis-por-modulo.png)
 
 **Financeiro** — pode importar DANFEs, localizar notas assinadas e imprimir a via assinada.
 
-![Tela do perfil Financeiro com Importar DANFE e Imprimir DANFE assinada em três notas fictícias](imagens/sistema-de-estoque/danfes-assinadas-financeiro.png)
+[![Ações Importar DANFE e Imprimir DANFE assinada no perfil Financeiro](imagens/sistema-de-estoque/danfes-assinadas-financeiro-recorte.jpg)](https://raw.githubusercontent.com/kleibercf/kleibercf/main/imagens/sistema-de-estoque/danfes-assinadas-financeiro.png)
 
-**Vendedor** — pode consultar o PDF assinado e imprimi-lo nas unidades autorizadas.
+[Abrir imagem em tamanho original](https://raw.githubusercontent.com/kleibercf/kleibercf/main/imagens/sistema-de-estoque/danfes-assinadas-financeiro.png)
 
-![Tela do perfil Vendedor com Consultar PDF e Imprimir DANFE assinada em três notas fictícias](imagens/sistema-de-estoque/danfes-assinadas-vendedor.png)
+**Vendedor** — pode consultar o PDF original e imprimir a via assinada nas unidades autorizadas. O print da versão 1.7.0 mostra o rótulo **Consultar PDF** usado na época.
+
+[![Ações Consultar PDF e Imprimir DANFE assinada no perfil Vendedor na versão 1.7.0](imagens/sistema-de-estoque/danfes-assinadas-vendedor-recorte.jpg)](https://raw.githubusercontent.com/kleibercf/kleibercf/main/imagens/sistema-de-estoque/danfes-assinadas-vendedor.png)
+
+[Abrir imagem em tamanho original](https://raw.githubusercontent.com/kleibercf/kleibercf/main/imagens/sistema-de-estoque/danfes-assinadas-vendedor.png)
 
 **Aparência** — cada usuário pode experimentar o modo escuro e salvar sua preferência em Minha conta.
 
-![Modo escuro da versão 1.6.0 na aba Minha conta](imagens/sistema-de-estoque/aparencia-escura.png)
+[![Opção Escuro selecionada na área de aparência da conta de demonstração](imagens/sistema-de-estoque/aparencia-escura-recorte.jpg)](https://raw.githubusercontent.com/kleibercf/kleibercf/main/imagens/sistema-de-estoque/aparencia-escura.png)
+
+[Abrir imagem em tamanho original](https://raw.githubusercontent.com/kleibercf/kleibercf/main/imagens/sistema-de-estoque/aparencia-escura.png)
 
 **Relatório de contagem** — o relatório gerado após a aprovação compara as quantidades contadas com os saldos do sistema e destaca as diferenças.
 
-![Relatório gerado para uma contagem fictícia de seis itens, com duas divergências](imagens/sistema-de-estoque/relatorio-de-contagem.png)
+[![Resumo fictício com seis itens, duas divergências e os valores contados ao lado do saldo](imagens/sistema-de-estoque/relatorio-de-contagem-recorte.jpg)](https://raw.githubusercontent.com/kleibercf/kleibercf/main/imagens/sistema-de-estoque/relatorio-de-contagem.png)
+
+[Abrir imagem em tamanho original](https://raw.githubusercontent.com/kleibercf/kleibercf/main/imagens/sistema-de-estoque/relatorio-de-contagem.png)
 
 ### Gerenciador de Discos
 

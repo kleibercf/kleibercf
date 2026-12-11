@@ -84,6 +84,21 @@ Atuei na arquitetura e no desenvolvimento da interface, dos fluxos de estoque, d
 
 ![Tela de Entregas com três requisições fictícias e progresso dos itens](imagens/sistema-de-estoque/entregas.png)
 
+##### Pré-Entrega Técnica em várias unidades
+
+1. Em **Itens do checklist**, abra o modelo da **Agrointer Matriz** e adicione o item fictício **Validar número de série / chassi** ao grupo **Identificação do equipamento**. Marque **Agrointer Uberaba** e **Agromonta** em **Salvar novos itens também em** e use **Salvar modelo**.
+
+   ![Checklist da Matriz com o novo item de chassi, as duas unidades marcadas e o botão Salvar modelo](imagens/sistema-de-estoque/checklist-varias-unidades.jpg)
+
+2. Abra o modelo de **Agrointer Uberaba**. A validação de chassi aparece no checklist junto com o item próprio **Medir a pressão dos pneus na vistoria local**.
+
+   ![Checklist de Uberaba com a validação de chassi e a conferência local de pressão dos pneus](imagens/sistema-de-estoque/checklist-uberaba.jpg)
+
+3. Abra o modelo de **Agromonta**. A unidade recebeu a mesma validação de chassi e manteve o item próprio **Conferir kit de sinalização da unidade**.
+
+   ![Checklist da Agromonta com a validação de chassi e a conferência local do kit de sinalização](imagens/sistema-de-estoque/checklist-agromonta.jpg)
+
+
 **Central de Usuários** — em **Perfis**, marque as ações liberadas para cada módulo. Em **Usuários → Editar**, selecione um perfil por módulo, marque as unidades autorizadas e salve.
 
 ![Central de Usuários da versão 1.7.0 com três contas fictícias, seus perfis e as unidades autorizadas](imagens/sistema-de-estoque/central-de-usuarios.png)

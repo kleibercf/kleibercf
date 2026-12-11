@@ -181,14 +181,22 @@ A suíte inclui 33 verificações com discos simulados, incluindo cancelamento, 
 
 #### Demonstração com discos simulados
 
+Cada recorte destaca os campos principais para leitura no celular. Toque no recorte ou em **Abrir imagem em tamanho original** para ver a tela completa.
+
 **Menu principal** — reúne as opções de consulta, formatação e gestão de partições.
 
-![Menu do Gerenciador de Discos com as opções de consulta, formatação e particionamento](imagens/gerenciador-de-discos/menu.png)
+[![Recorte do menu com opções para listar discos, formatar e gerenciar partições](imagens/gerenciador-de-discos/menu-recorte.jpg)](https://raw.githubusercontent.com/kleibercf/kleibercf/main/imagens/gerenciador-de-discos/menu.png)
+
+[Abrir imagem em tamanho original](https://raw.githubusercontent.com/kleibercf/kleibercf/main/imagens/gerenciador-de-discos/menu.png)
 
 **Lista de discos** — mostra um disco do sistema protegido, um SSD externo e um pendrive, todos com modelos e identificadores fictícios.
 
-![Lista simulada com o disco do sistema protegido, um SSD externo e um pendrive](imagens/gerenciador-de-discos/lista-de-discos.png)
+[![Disco de sistema protegido, SSD externo e pendrive em uma lista simulada](imagens/gerenciador-de-discos/lista-de-discos-recorte.jpg)](https://raw.githubusercontent.com/kleibercf/kleibercf/main/imagens/gerenciador-de-discos/lista-de-discos.png)
+
+[Abrir imagem em tamanho original](https://raw.githubusercontent.com/kleibercf/kleibercf/main/imagens/gerenciador-de-discos/lista-de-discos.png)
 
 **Confirmação de formatação** — mostra o dispositivo, a partição, o sistema de arquivos e a frase exigida para confirmar. Na demonstração, a operação é cancelada.
 
-![Confirmação de formatação em exFAT de um pendrive fictício, seguida do cancelamento](imagens/gerenciador-de-discos/confirmacao-de-formatacao.png)
+[![Resumo simulado de formatação em exFAT e mensagem de cancelamento](imagens/gerenciador-de-discos/confirmacao-de-formatacao-recorte.jpg)](https://raw.githubusercontent.com/kleibercf/kleibercf/main/imagens/gerenciador-de-discos/confirmacao-de-formatacao.png)
+
+[Abrir imagem em tamanho original](https://raw.githubusercontent.com/kleibercf/kleibercf/main/imagens/gerenciador-de-discos/confirmacao-de-formatacao.png)

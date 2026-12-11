@@ -86,23 +86,23 @@ Atuei na arquitetura e no desenvolvimento da interface, dos fluxos de estoque, d
 
 ##### Pré-Entrega Técnica em várias unidades
 
-No celular, abra a imagem em tamanho original pelo link abaixo de cada print para ampliar os campos.
+Os recortes destacam os campos do checklist para leitura no celular. Toque no recorte ou no link abaixo para abrir a imagem completa.
 
 1. Em **Itens do checklist**, abra o modelo da **Agrointer Matriz** e adicione o item fictício **Validar número de série / chassi** ao grupo **Identificação do equipamento**. Marque **Agrointer Uberaba** e **Agromonta** em **Salvar novos itens também em** e use **Salvar modelo**.
 
-   ![Checklist da Matriz com o novo item de chassi, as duas unidades marcadas e o botão Salvar modelo](imagens/sistema-de-estoque/checklist-varias-unidades.jpg)
+   [![Recorte da Matriz com Uberaba e Agromonta marcadas para receber a validação de chassi](imagens/sistema-de-estoque/checklist-varias-unidades-recorte.jpg)](https://raw.githubusercontent.com/kleibercf/kleibercf/main/imagens/sistema-de-estoque/checklist-varias-unidades.jpg)
 
    [Abrir imagem da Matriz em tamanho original](https://raw.githubusercontent.com/kleibercf/kleibercf/main/imagens/sistema-de-estoque/checklist-varias-unidades.jpg)
 
 2. Abra o modelo de **Agrointer Uberaba**. A validação de chassi aparece no checklist junto com o item próprio **Medir a pressão dos pneus na vistoria local**.
 
-   ![Checklist de Uberaba com a validação de chassi e a conferência local de pressão dos pneus](imagens/sistema-de-estoque/checklist-uberaba.jpg)
+   [![Recorte de Uberaba com a validação de chassi e a conferência local de pressão dos pneus](imagens/sistema-de-estoque/checklist-uberaba-recorte.jpg)](https://raw.githubusercontent.com/kleibercf/kleibercf/main/imagens/sistema-de-estoque/checklist-uberaba.jpg)
 
    [Abrir imagem de Uberaba em tamanho original](https://raw.githubusercontent.com/kleibercf/kleibercf/main/imagens/sistema-de-estoque/checklist-uberaba.jpg)
 
 3. Abra o modelo de **Agromonta**. A unidade recebeu a mesma validação de chassi e manteve o item próprio **Conferir kit de sinalização da unidade**.
 
-   ![Checklist da Agromonta com a validação de chassi e a conferência local do kit de sinalização](imagens/sistema-de-estoque/checklist-agromonta.jpg)
+   [![Recorte de Agromonta com a validação de chassi e a conferência local do kit de sinalização](imagens/sistema-de-estoque/checklist-agromonta-recorte.jpg)](https://raw.githubusercontent.com/kleibercf/kleibercf/main/imagens/sistema-de-estoque/checklist-agromonta.jpg)
 
    [Abrir imagem da Agromonta em tamanho original](https://raw.githubusercontent.com/kleibercf/kleibercf/main/imagens/sistema-de-estoque/checklist-agromonta.jpg)
 

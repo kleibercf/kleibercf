@@ -72,7 +72,7 @@ Desenvolvi uma central web para organizar o estoque por unidade, da identificaç
 
 Atuei na arquitetura e no desenvolvimento da interface, dos fluxos de estoque, dos controles de acesso e do processamento dos documentos.
 
-**Versão** — 1.9.0
+**Versão** — 1.9.1
 
 **Tecnologias** — Node.js, SQLite, JavaScript, HTML, CSS e Python para processamento de PDFs.
 
@@ -129,6 +129,13 @@ Cada recorte destaca os campos principais para leitura no celular. Toque no reco
    [![Recorte de Agromonta com a validação de chassi e a conferência local do kit de sinalização](imagens/sistema-de-estoque/checklist-agromonta-recorte.jpg)](https://raw.githubusercontent.com/kleibercf/kleibercf/main/imagens/sistema-de-estoque/checklist-agromonta.jpg)
 
    [Abrir imagem da Agromonta em tamanho original](https://raw.githubusercontent.com/kleibercf/kleibercf/main/imagens/sistema-de-estoque/checklist-agromonta.jpg)
+
+
+**Edição de um item existente** — na versão 1.9.1, é possível editar um item e salvar com outras unidades marcadas. A edição é aplicada à unidade aberta. As unidades marcadas recebem os itens novos, quando houver.
+
+[![Prévia do checklist fictício da Matriz com a confirmação de salvamento e o item de identificação editado](imagens/sistema-de-estoque/checklist-edicao-191-recorte.jpg)](https://raw.githubusercontent.com/kleibercf/kleibercf/main/imagens/sistema-de-estoque/checklist-edicao-191.jpg)
+
+[Abrir imagem em tamanho original](https://raw.githubusercontent.com/kleibercf/kleibercf/main/imagens/sistema-de-estoque/checklist-edicao-191.jpg)
 
 
 **Central de Usuários** — em **Perfis**, marque as ações liberadas para cada módulo. Em **Usuários → Editar**, selecione um perfil por módulo, marque as unidades autorizadas e salve.

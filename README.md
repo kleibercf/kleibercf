@@ -20,29 +20,43 @@ Atuei na arquitetura e no desenvolvimento da aplicação, da interface à persis
 
 #### Demonstração com dados fictícios
 
+Cada recorte destaca os campos principais para leitura no celular. Toque no recorte ou em **Abrir imagem em tamanho original** para ver a tela completa.
+
 **Meu ponto** — O funcionário registra a jornada e acompanha seu histórico e as pendências.
 
-![Tela Meu ponto com registros de entrada, intervalo e histórico de marcações](imagens/sistema-de-ponto/meu-ponto.png)
+[![Marcações de entrada e intervalo, botão de fim de expediente e histórico fictício](imagens/sistema-de-ponto/meu-ponto-recorte.jpg)](https://raw.githubusercontent.com/kleibercf/kleibercf/main/imagens/sistema-de-ponto/meu-ponto.png)
+
+[Abrir imagem em tamanho original](https://raw.githubusercontent.com/kleibercf/kleibercf/main/imagens/sistema-de-ponto/meu-ponto.png)
 
 **Validação de justificativas** — O RH analisa solicitações de atraso ou marcação faltante e decide se deve validar, devolver ou recusar.
 
-![Tela de validação com três justificativas fictícias aguardando análise do RH](imagens/sistema-de-ponto/validacao-de-justificativas.png)
+[![Três justificativas prontas para análise, com as ações Validar, Devolver e Recusar](imagens/sistema-de-ponto/validacao-de-justificativas-recorte.jpg)](https://raw.githubusercontent.com/kleibercf/kleibercf/main/imagens/sistema-de-ponto/validacao-de-justificativas.png)
+
+[Abrir imagem em tamanho original](https://raw.githubusercontent.com/kleibercf/kleibercf/main/imagens/sistema-de-ponto/validacao-de-justificativas.png)
 
 **Fechamento do período** — O RH confere horas previstas, trabalhadas e saldos antes de finalizar as folhas e exportá-las em PDF.
 
-![Relatório de ponto com duas folhas finalizadas, uma pendente e opções de exportação em PDF](imagens/sistema-de-ponto/fechamento-do-periodo.png)
+[![Duas folhas finalizadas, uma pendência e as opções de exportação em PDF](imagens/sistema-de-ponto/fechamento-do-periodo-recorte.jpg)](https://raw.githubusercontent.com/kleibercf/kleibercf/main/imagens/sistema-de-ponto/fechamento-do-periodo.png)
+
+[Abrir imagem em tamanho original](https://raw.githubusercontent.com/kleibercf/kleibercf/main/imagens/sistema-de-ponto/fechamento-do-periodo.png)
 
 **Banco de horas** — O RH acompanha os saldos por funcionário, os créditos e débitos lançados e o valor a pagar em folha.
 
-![Tela de Banco de horas com saldos por funcionário e um lançamento de crédito](imagens/sistema-de-ponto/banco-de-horas.png)
+[![Saldos fictícios do período, valores a pagar, débito e lançamento de crédito](imagens/sistema-de-ponto/banco-de-horas-recorte.jpg)](https://raw.githubusercontent.com/kleibercf/kleibercf/main/imagens/sistema-de-ponto/banco-de-horas.png)
+
+[Abrir imagem em tamanho original](https://raw.githubusercontent.com/kleibercf/kleibercf/main/imagens/sistema-de-ponto/banco-de-horas.png)
 
 **Folha finalizada** — A folha individual reúne as marcações diárias, as horas previstas e trabalhadas e o saldo do período após o fechamento.
 
-![Folha individual finalizada com cinco dias de marcações e saldo positivo de uma hora](imagens/sistema-de-ponto/folha-finalizada.png)
+[![Folha fictícia finalizada com cinco dias de marcações e saldo positivo de uma hora](imagens/sistema-de-ponto/folha-finalizada-recorte.jpg)](https://raw.githubusercontent.com/kleibercf/kleibercf/main/imagens/sistema-de-ponto/folha-finalizada.png)
+
+[Abrir imagem em tamanho original](https://raw.githubusercontent.com/kleibercf/kleibercf/main/imagens/sistema-de-ponto/folha-finalizada.png)
 
 **Relatório gerado em PDF** — A folha exportada reúne as marcações, o resumo de horas e os campos de assinatura.
 
-<img src="imagens/sistema-de-ponto/relatorio-gerado.png" width="680" alt="Folha de ponto exportada em PDF com dados fictícios, tabela de marcações, resumo e campos de assinatura">
+[![Recorte da folha exportada em PDF com as marcações fictícias e o resumo de horas](imagens/sistema-de-ponto/relatorio-gerado-recorte.jpg)](https://raw.githubusercontent.com/kleibercf/kleibercf/main/imagens/sistema-de-ponto/relatorio-gerado.png)
+
+[Abrir imagem em tamanho original](https://raw.githubusercontent.com/kleibercf/kleibercf/main/imagens/sistema-de-ponto/relatorio-gerado.png)
 
 ### Sistema de Estoque
 

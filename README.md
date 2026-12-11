@@ -51,13 +51,14 @@ Desenvolvi uma central web para organizar o estoque por unidade, da identificaç
 - **Contagem Diária** — importação de listas em CSV, contagem cega com leitura de QR e aprovação, com recontagem dos itens divergentes.
 - **Balanço de Estoque** — contagem por rua e prateleira, consolidação de rodadas, filtros de acompanhamento e exportação em CSV para o ERP Solution.
 - **Etiquetas QR** — geração a partir de CSV, com modelo A4 e layouts personalizáveis. A prévia mostra as medidas da página e das etiquetas e oferece uma folha para teste de alinhamento.
-- **Entregas** — registro de retiradas e entregas a partir de requisições e DANFEs em PDF, com assinatura, impressão em lote e histórico de notas excluídas. A consulta e a impressão da via assinada do DANFE têm permissões próprias.
+- **Entregas** — registro de retiradas e entregas a partir de requisições e DANFEs em PDF, com assinatura, impressão em lote e histórico de notas excluídas. A consulta do PDF original e a impressão da via assinada têm permissões próprias.
+- **Pré-Entrega e Entrega Técnica** — checklists de equipamentos com grupos, fotos, assinaturas, aprovação e PDFs. Novos itens podem ser cadastrados de uma só vez em várias unidades, preservando as verificações específicas de cada uma.
 - **Central de Usuários** — atribui um perfil por módulo e define as unidades autorizadas. O Administrador tem acesso total. A exclusão de DANFEs e a consulta ao histórico são permissões do perfil de Entregas.
 - **Minha conta** — alteração de nome, senha e aparência. O modo escuro tem prévia imediata e a preferência salva acompanha a conta nas telas do sistema.
 
 Atuei na arquitetura e no desenvolvimento da interface, dos fluxos de estoque, dos controles de acesso e do processamento dos documentos.
 
-**Versão** — 1.7.0
+**Versão** — 1.9.0
 
 **Tecnologias** — Node.js, SQLite, JavaScript, HTML, CSS e Python para processamento de PDFs.
 

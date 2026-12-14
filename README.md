@@ -72,7 +72,7 @@ Desenvolvi uma central web para organizar o estoque por unidade, da identificaç
 
 Atuei na arquitetura e no desenvolvimento da interface, dos fluxos de estoque, dos controles de acesso e do processamento dos documentos.
 
-**Versão** — 1.9.2
+**Versão** — 1.9.3
 
 **Tecnologias** — Node.js, SQLite, JavaScript, HTML, CSS e Python para processamento de PDFs.
 
@@ -115,6 +115,12 @@ Cada recorte destaca os campos principais para leitura no celular. Toque no reco
 [![Campo para informar o código do vendedor em uma DANFE fictícia](imagens/sistema-de-estoque/codigo-vendedor-danfe-recorte.jpg)](https://raw.githubusercontent.com/kleibercf/kleibercf/main/imagens/sistema-de-estoque/codigo-vendedor-danfe.png)
 
 [Abrir imagem em tamanho original](https://raw.githubusercontent.com/kleibercf/kleibercf/main/imagens/sistema-de-estoque/codigo-vendedor-danfe.png)
+
+**Exclusão de DANFEs na lista** — em Entrega de Mercadoria, quem tem permissão na unidade pode excluir uma nota ao lado de **Abrir NF** ou selecionar várias na coluna **Excluir**. A confirmação mostra as notas do lote. Notas com entrega registrada ficam protegidas.
+
+[![Confirmação para excluir duas DANFEs fictícias de unidades diferentes](imagens/sistema-de-estoque/danfe-exclusao-lote-recorte.jpg)](https://raw.githubusercontent.com/kleibercf/kleibercf/main/imagens/sistema-de-estoque/danfe-exclusao-lote.png)
+
+[Abrir imagem em tamanho original](https://raw.githubusercontent.com/kleibercf/kleibercf/main/imagens/sistema-de-estoque/danfe-exclusao-lote.png)
 
 ##### Pré-Entrega Técnica em várias unidades
 

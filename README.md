@@ -72,7 +72,7 @@ Desenvolvi uma central web para organizar o estoque por unidade, da identificaç
 
 Atuei na arquitetura e no desenvolvimento da interface, dos fluxos de estoque, dos controles de acesso e do processamento dos documentos.
 
-**Versão** — 1.9.4
+**Versão** — 1.9.5
 
 **Tecnologias** — Node.js, SQLite, JavaScript, HTML, CSS e Python para processamento de PDFs.
 
@@ -127,6 +127,12 @@ Cada recorte destaca os campos principais para leitura no celular. Toque no reco
 [![Campo Matrícula em uma conta fictícia da Central de Usuários](imagens/sistema-de-estoque/matricula-do-funcionario-recorte.jpg)](https://raw.githubusercontent.com/kleibercf/kleibercf/main/imagens/sistema-de-estoque/matricula-do-funcionario.png)
 
 [Abrir imagem em tamanho original](https://raw.githubusercontent.com/kleibercf/kleibercf/main/imagens/sistema-de-estoque/matricula-do-funcionario.png)
+
+**Filtros nas contas cadastradas** — abra o menu de um cabeçalho para ordenar de A a Z ou de Z a A, ou para selecionar os valores exibidos. O exemplo mostra o filtro por unidade na Central de Usuários.
+
+[![Menu de unidades autorizadas com ordenação e caixas de seleção](imagens/sistema-de-estoque/usuarios-filtros-de-coluna-recorte.jpg)](https://raw.githubusercontent.com/kleibercf/kleibercf/main/imagens/sistema-de-estoque/usuarios-filtros-de-coluna.png)
+
+[Abrir imagem em tamanho original](https://raw.githubusercontent.com/kleibercf/kleibercf/main/imagens/sistema-de-estoque/usuarios-filtros-de-coluna.png)
 
 **Ícones de Entrega de Mercadoria** — a impressora e a lixeira do lote aparecem juntas acima da lista. Em cada nota elegível, a lixeira fica ao lado de **Abrir NF**.
 

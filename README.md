@@ -72,7 +72,7 @@ Desenvolvi uma central web para organizar o estoque por unidade, da identificaç
 
 Atuei na arquitetura e no desenvolvimento da interface, dos fluxos de estoque, dos controles de acesso e do processamento dos documentos.
 
-**Versão** — 1.9.5
+**Versão** — 1.9.6
 
 **Tecnologias** — Node.js, SQLite, JavaScript, HTML, CSS e Python para processamento de PDFs.
 
@@ -128,11 +128,17 @@ Cada recorte destaca os campos principais para leitura no celular. Toque no reco
 
 [Abrir imagem em tamanho original](https://raw.githubusercontent.com/kleibercf/kleibercf/main/imagens/sistema-de-estoque/matricula-do-funcionario.png)
 
-**Filtros nas contas cadastradas** — abra o menu de um cabeçalho para ordenar de A a Z ou de Z a A, ou para selecionar os valores exibidos. O exemplo mostra o filtro por unidade na Central de Usuários.
+**Filtros nas contas cadastradas** — abra o menu de um cabeçalho para ordenar de A a Z ou de Z a A, ou para selecionar os valores exibidos. A busca no menu reduz as opções exibidas. A tabela é filtrada ao clicar em **Aplicar filtro**.
 
 [![Menu de unidades autorizadas com ordenação e caixas de seleção](imagens/sistema-de-estoque/usuarios-filtros-de-coluna-recorte.jpg)](https://raw.githubusercontent.com/kleibercf/kleibercf/main/imagens/sistema-de-estoque/usuarios-filtros-de-coluna.png)
 
 [Abrir imagem em tamanho original](https://raw.githubusercontent.com/kleibercf/kleibercf/main/imagens/sistema-de-estoque/usuarios-filtros-de-coluna.png)
+
+**Permissões em árvore** — em cada perfil, as telas ficam indentadas abaixo do módulo. Linhas verdes indicam perfis ativos e linhas vermelhas indicam perfis inativos. A mesma convenção de cores é usada na lista de contas.
+
+[![Módulos em negrito com telas indentadas em um perfil de demonstração no tema escuro](imagens/sistema-de-estoque/perfis-arvore-tema-escuro-recorte.jpg)](https://raw.githubusercontent.com/kleibercf/kleibercf/main/imagens/sistema-de-estoque/perfis-arvore-tema-escuro.png)
+
+[Abrir imagem em tamanho original](https://raw.githubusercontent.com/kleibercf/kleibercf/main/imagens/sistema-de-estoque/perfis-arvore-tema-escuro.png)
 
 **Ícones de Entrega de Mercadoria** — a impressora e a lixeira do lote aparecem juntas acima da lista. Em cada nota elegível, a lixeira fica ao lado de **Abrir NF**.
 

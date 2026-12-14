@@ -72,7 +72,7 @@ Desenvolvi uma central web para organizar o estoque por unidade, da identificaç
 
 Atuei na arquitetura e no desenvolvimento da interface, dos fluxos de estoque, dos controles de acesso e do processamento dos documentos.
 
-**Versão** — 1.9.3
+**Versão** — 1.9.4
 
 **Tecnologias** — Node.js, SQLite, JavaScript, HTML, CSS e Python para processamento de PDFs.
 
@@ -110,7 +110,7 @@ Cada recorte destaca os campos principais para leitura no celular. Toque no reco
 
 [Abrir imagem em tamanho original](https://raw.githubusercontent.com/kleibercf/kleibercf/main/imagens/sistema-de-estoque/entregas.png)
 
-**Código do vendedor na importação da DANFE** — quando o PDF não informa um código que o sistema consiga ler, o campo aparece no arquivo pendente. O código digitado é consultado no histórico das unidades autorizadas.
+**Código do vendedor na importação da DANFE** — quando o PDF não informa um código que o sistema consiga ler, o campo aparece no arquivo pendente. O código digitado é consultado na Central de Usuários e, se necessário, no histórico das unidades autorizadas.
 
 [![Campo para informar o código do vendedor em uma DANFE fictícia](imagens/sistema-de-estoque/codigo-vendedor-danfe-recorte.jpg)](https://raw.githubusercontent.com/kleibercf/kleibercf/main/imagens/sistema-de-estoque/codigo-vendedor-danfe.png)
 
@@ -121,6 +121,18 @@ Cada recorte destaca os campos principais para leitura no celular. Toque no reco
 [![Confirmação para excluir duas DANFEs fictícias de unidades diferentes](imagens/sistema-de-estoque/danfe-exclusao-lote-recorte.jpg)](https://raw.githubusercontent.com/kleibercf/kleibercf/main/imagens/sistema-de-estoque/danfe-exclusao-lote.png)
 
 [Abrir imagem em tamanho original](https://raw.githubusercontent.com/kleibercf/kleibercf/main/imagens/sistema-de-estoque/danfe-exclusao-lote.png)
+
+**Matrícula do funcionário** — na Central de Usuários, a matrícula associa o código do vendedor ao nome completo da conta. O filtro de Entregas aceita código ou nome, lista os funcionários ativos primeiro e inclui os inativos com notas no histórico visível.
+
+[![Campo Matrícula em uma conta fictícia da Central de Usuários](imagens/sistema-de-estoque/matricula-do-funcionario-recorte.jpg)](https://raw.githubusercontent.com/kleibercf/kleibercf/main/imagens/sistema-de-estoque/matricula-do-funcionario.png)
+
+[Abrir imagem em tamanho original](https://raw.githubusercontent.com/kleibercf/kleibercf/main/imagens/sistema-de-estoque/matricula-do-funcionario.png)
+
+**Ícones de Entrega de Mercadoria** — a impressora e a lixeira do lote aparecem juntas acima da lista. Em cada nota elegível, a lixeira fica ao lado de **Abrir NF**.
+
+[![Ícone de lixeira ao lado de Abrir NF em uma nota fictícia](imagens/sistema-de-estoque/danfe-acoes-compactas-recorte.jpg)](https://raw.githubusercontent.com/kleibercf/kleibercf/main/imagens/sistema-de-estoque/danfe-acoes-compactas.png)
+
+[Abrir imagem em tamanho original](https://raw.githubusercontent.com/kleibercf/kleibercf/main/imagens/sistema-de-estoque/danfe-acoes-compactas.png)
 
 ##### Pré-Entrega Técnica em várias unidades
 

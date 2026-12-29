@@ -40,6 +40,12 @@ Cada recorte destaca os campos principais para leitura no celular. Toque no reco
 
 [Abrir imagem em tamanho original](https://raw.githubusercontent.com/kleibercf/kleibercf/main/imagens/sistema-de-ponto/feriados.png)
 
+**Exclusão de feriados** — O RH seleciona uma ou mais unidades e confere a data antes de excluir. As folhas já fechadas preservam o calendário do fechamento.
+
+[![Exclusão de um feriado em duas unidades fictícias](imagens/sistema-de-ponto/delete-recorte.jpg)](https://raw.githubusercontent.com/kleibercf/kleibercf/main/imagens/sistema-de-ponto/delete.png)
+
+[Abrir imagem em tamanho original](https://raw.githubusercontent.com/kleibercf/kleibercf/main/imagens/sistema-de-ponto/delete.png)
+
 **Meu ponto** — Em feriados sem expediente na unidade, os botões de registro ficam desabilitados. O histórico continua disponível.
 
 [![Registro desabilitado no feriado municipal e histórico fictício](imagens/sistema-de-ponto/meu-ponto-recorte.jpg)](https://raw.githubusercontent.com/kleibercf/kleibercf/main/imagens/sistema-de-ponto/meu-ponto.png)
@@ -57,6 +63,12 @@ Cada recorte destaca os campos principais para leitura no celular. Toque no reco
 [![Três justificativas prontas para análise, com as ações Validar, Devolver e Recusar](imagens/sistema-de-ponto/validacao-de-justificativas-recorte.jpg)](https://raw.githubusercontent.com/kleibercf/kleibercf/main/imagens/sistema-de-ponto/validacao-de-justificativas.png)
 
 [Abrir imagem em tamanho original](https://raw.githubusercontent.com/kleibercf/kleibercf/main/imagens/sistema-de-ponto/validacao-de-justificativas.png)
+
+**Correção de abonos** — Na versão 1.10.0, o RH pode corrigir a duração de um atraso já abonado em uma folha aberta. O histórico registra os valores anterior e novo e o motivo da correção. As batidas e os anexos ficam preservados.
+
+[![Correção fictícia de um abono de 90 para 45 minutos](imagens/sistema-de-ponto/abono-recorte.jpg)](https://raw.githubusercontent.com/kleibercf/kleibercf/main/imagens/sistema-de-ponto/abono.png)
+
+[Abrir imagem em tamanho original](https://raw.githubusercontent.com/kleibercf/kleibercf/main/imagens/sistema-de-ponto/abono.png)
 
 **Encerrar sem alteração** — Na versão 1.8.0, o RH pode dispensar a resposta a um pedido de marcação ainda pendente. O histórico registra o motivo e o responsável. As batidas originais ficam preservadas.
 

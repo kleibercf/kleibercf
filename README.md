@@ -22,7 +22,7 @@ Atuei na arquitetura e no desenvolvimento da aplicação, da interface à persis
 
 Cada recorte destaca os campos principais para leitura no celular. Toque no recorte ou em **Abrir imagem em tamanho original** para ver a tela completa.
 
-**Menu recolhível** — Na versão 1.7.1, o botão antes do título da página recolhe e expande o menu. No computador, os ícones continuam disponíveis. O navegador guarda a preferência.
+**Menu recolhível** — O botão antes do título da página recolhe e expande o menu. O cabeçalho fica compacto e visível durante a rolagem. No computador, os ícones continuam disponíveis. O navegador guarda a preferência.
 
 [![Menu lateral recolhido no cadastro de funcionários fictícios](imagens/sistema-de-ponto/menu-recorte.jpg)](https://raw.githubusercontent.com/kleibercf/kleibercf/main/imagens/sistema-de-ponto/menu.png)
 
@@ -33,6 +33,12 @@ Cada recorte destaca os campos principais para leitura no celular. Toque no reco
 [![Configuração de carga semanal com data de vigência e motivo](imagens/sistema-de-ponto/escala-recorte.jpg)](https://raw.githubusercontent.com/kleibercf/kleibercf/main/imagens/sistema-de-ponto/escala.png)
 
 [Abrir imagem em tamanho original](https://raw.githubusercontent.com/kleibercf/kleibercf/main/imagens/sistema-de-ponto/escala.png)
+
+**Feriados por unidade** — Na versão 1.9.0, o RH pode cadastrar ou transferir um feriado em várias unidades de uma vez. A mudança remove a data anterior somente nas unidades selecionadas. Se a nova data já estiver ocupada, o sistema preserva os registros e avisa o RH.
+
+[![Edição de feriado em duas unidades fictícias pelo celular](imagens/sistema-de-ponto/feriados-recorte.jpg)](https://raw.githubusercontent.com/kleibercf/kleibercf/main/imagens/sistema-de-ponto/feriados.png)
+
+[Abrir imagem em tamanho original](https://raw.githubusercontent.com/kleibercf/kleibercf/main/imagens/sistema-de-ponto/feriados.png)
 
 **Meu ponto** — Em feriados sem expediente na unidade, os botões de registro ficam desabilitados. O histórico continua disponível.
 

@@ -52,13 +52,19 @@ Cada recorte destaca os campos principais para leitura no celular. Toque no reco
 
 [Abrir imagem em tamanho original](https://raw.githubusercontent.com/kleibercf/kleibercf/main/imagens/sistema-de-ponto/validacao-de-justificativas.png)
 
+**Encerrar sem alteração** — Na versão 1.8.0, o RH pode dispensar a resposta a um pedido de marcação ainda pendente. O histórico registra o motivo e o responsável. As batidas originais ficam preservadas.
+
+[![Encerramento de uma solicitação fictícia sem alterar a entrada](imagens/sistema-de-ponto/encerrar-recorte.jpg)](https://raw.githubusercontent.com/kleibercf/kleibercf/main/imagens/sistema-de-ponto/encerrar.png)
+
+[Abrir imagem em tamanho original](https://raw.githubusercontent.com/kleibercf/kleibercf/main/imagens/sistema-de-ponto/encerrar.png)
+
 **Fechamento do período** — O RH confere as 42 horas previstas na semana de exemplo, as horas trabalhadas e os saldos antes de finalizar as folhas e exportá-las em PDF.
 
 [![Duas folhas finalizadas, uma pendência e as opções de exportação em PDF](imagens/sistema-de-ponto/fechamento-do-periodo-recorte.jpg)](https://raw.githubusercontent.com/kleibercf/kleibercf/main/imagens/sistema-de-ponto/fechamento-do-periodo.png)
 
 [Abrir imagem em tamanho original](https://raw.githubusercontent.com/kleibercf/kleibercf/main/imagens/sistema-de-ponto/fechamento-do-periodo.png)
 
-**Banco de horas** — O RH confere saldos, créditos e débitos em uma tabela no computador. Em telas menores, os valores ficam agrupados por funcionário para facilitar a leitura sem rolagem horizontal.
+**Banco de horas** — A consulta abre com funcionários ativos. O RH pode escolher inativos ou todos para conferir saldos, créditos e débitos. Em telas menores, os valores ficam agrupados por funcionário para facilitar a leitura sem rolagem horizontal.
 
 [![Saldos fictícios do período, valores a pagar, débito e lançamento de crédito](imagens/sistema-de-ponto/banco-de-horas-recorte.jpg)](https://raw.githubusercontent.com/kleibercf/kleibercf/main/imagens/sistema-de-ponto/banco-de-horas.png)
 

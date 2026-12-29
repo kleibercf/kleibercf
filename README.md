@@ -22,6 +22,18 @@ Atuei na arquitetura e no desenvolvimento da aplicação, da interface à persis
 
 Cada recorte destaca os campos principais para leitura no celular. Toque no recorte ou em **Abrir imagem em tamanho original** para ver a tela completa.
 
+**Menu recolhível** — Na versão 1.7.0, o menu dá mais espaço às tabelas e mantém os ícones no computador. O navegador guarda a preferência.
+
+[![Menu lateral recolhido no cadastro de funcionários fictícios](imagens/sistema-de-ponto/menu-recorte.jpg)](https://raw.githubusercontent.com/kleibercf/kleibercf/main/imagens/sistema-de-ponto/menu.png)
+
+[Abrir imagem em tamanho original](https://raw.githubusercontent.com/kleibercf/kleibercf/main/imagens/sistema-de-ponto/menu.png)
+
+**Jornadas por vigência** — O RH define quando cada jornada começa. O exemplo mostra uma escala 5×2 com duas faixas de horário. O cálculo preserva as batidas e as jornadas anteriores.
+
+[![Configuração de carga semanal com data de vigência e motivo](imagens/sistema-de-ponto/escala-recorte.jpg)](https://raw.githubusercontent.com/kleibercf/kleibercf/main/imagens/sistema-de-ponto/escala.png)
+
+[Abrir imagem em tamanho original](https://raw.githubusercontent.com/kleibercf/kleibercf/main/imagens/sistema-de-ponto/escala.png)
+
 **Meu ponto** — Em feriados sem expediente na unidade, os botões de registro ficam desabilitados. O histórico continua disponível.
 
 [![Registro desabilitado no feriado municipal e histórico fictício](imagens/sistema-de-ponto/meu-ponto-recorte.jpg)](https://raw.githubusercontent.com/kleibercf/kleibercf/main/imagens/sistema-de-ponto/meu-ponto.png)
@@ -40,7 +52,7 @@ Cada recorte destaca os campos principais para leitura no celular. Toque no reco
 
 [Abrir imagem em tamanho original](https://raw.githubusercontent.com/kleibercf/kleibercf/main/imagens/sistema-de-ponto/validacao-de-justificativas.png)
 
-**Fechamento do período** — O RH confere horas previstas, trabalhadas e saldos antes de finalizar as folhas e exportá-las em PDF.
+**Fechamento do período** — O RH confere as 42 horas previstas na semana de exemplo, as horas trabalhadas e os saldos antes de finalizar as folhas e exportá-las em PDF.
 
 [![Duas folhas finalizadas, uma pendência e as opções de exportação em PDF](imagens/sistema-de-ponto/fechamento-do-periodo-recorte.jpg)](https://raw.githubusercontent.com/kleibercf/kleibercf/main/imagens/sistema-de-ponto/fechamento-do-periodo.png)
 
@@ -58,7 +70,7 @@ Cada recorte destaca os campos principais para leitura no celular. Toque no reco
 
 [Abrir imagem em tamanho original](https://raw.githubusercontent.com/kleibercf/kleibercf/main/imagens/sistema-de-ponto/folha-finalizada.png)
 
-**Relatório gerado em PDF** — A folha exportada reúne as marcações, o resumo de horas e os campos de assinatura.
+**Relatório gerado em PDF** — A folha exportada mostra os horários da escala 5×2, as marcações, o resumo de horas e os campos de assinatura.
 
 [![Recorte da folha exportada em PDF com as marcações fictícias e o resumo de horas](imagens/sistema-de-ponto/relatorio-gerado-recorte.jpg)](https://raw.githubusercontent.com/kleibercf/kleibercf/main/imagens/sistema-de-ponto/relatorio-gerado.png)
 

@@ -94,7 +94,7 @@ Cada recorte destaca os campos principais para leitura no celular. Toque no reco
 
 [Abrir imagem em tamanho original](https://raw.githubusercontent.com/kleibercf/kleibercf/main/imagens/sistema-de-ponto/folha-finalizada.png)
 
-**Relatório gerado em PDF** — A folha exportada mostra os horários da escala 5×2, as marcações, o resumo de horas e os campos de assinatura.
+**Relatório gerado em PDF** — Na versão 1.10.1, a coluna de ocorrências distingue a jornada sem abono do atraso justificado com horas abonadas. Quando os detalhes ultrapassam a página, o PDF inclui um anexo.
 
 [![Recorte da folha exportada em PDF com as marcações fictícias e o resumo de horas](imagens/sistema-de-ponto/relatorio-gerado-recorte.jpg)](https://raw.githubusercontent.com/kleibercf/kleibercf/main/imagens/sistema-de-ponto/relatorio-gerado.png)
 

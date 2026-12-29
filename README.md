@@ -22,11 +22,17 @@ Atuei na arquitetura e no desenvolvimento da aplicação, da interface à persis
 
 Cada recorte destaca os campos principais para leitura no celular. Toque no recorte ou em **Abrir imagem em tamanho original** para ver a tela completa.
 
-**Meu ponto** — O funcionário registra a jornada e acompanha seu histórico e as pendências.
+**Meu ponto** — Em feriados sem expediente na unidade, os botões de registro ficam desabilitados. O histórico continua disponível.
 
-[![Marcações de entrada e intervalo, botão de fim de expediente e histórico fictício](imagens/sistema-de-ponto/meu-ponto-recorte.jpg)](https://raw.githubusercontent.com/kleibercf/kleibercf/main/imagens/sistema-de-ponto/meu-ponto.png)
+[![Registro desabilitado no feriado municipal e histórico fictício](imagens/sistema-de-ponto/meu-ponto-recorte.jpg)](https://raw.githubusercontent.com/kleibercf/kleibercf/main/imagens/sistema-de-ponto/meu-ponto.png)
 
 [Abrir imagem em tamanho original](https://raw.githubusercontent.com/kleibercf/kleibercf/main/imagens/sistema-de-ponto/meu-ponto.png)
+
+**Jornada sem intervalo** — O RH confirma a entrada e o fim do expediente, informa o abono autorizado e registra o motivo. Ao voltar do histórico, a folha mantém a linha consultada.
+
+[![Exemplo de jornada sem intervalo com abono zero](imagens/sistema-de-ponto/jornada-recorte.jpg)](https://raw.githubusercontent.com/kleibercf/kleibercf/main/imagens/sistema-de-ponto/jornada.png)
+
+[Abrir imagem em tamanho original](https://raw.githubusercontent.com/kleibercf/kleibercf/main/imagens/sistema-de-ponto/jornada.png)
 
 **Validação de justificativas** — O RH analisa solicitações de atraso ou marcação faltante e decide se deve validar, devolver ou recusar.
 

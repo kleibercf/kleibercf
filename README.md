@@ -22,7 +22,7 @@ Atuei na arquitetura e no desenvolvimento da aplicação, da interface à persis
 
 Cada recorte destaca os campos principais para leitura no celular. Toque no recorte ou em **Abrir imagem em tamanho original** para ver a tela completa.
 
-**Menu recolhível** — Na versão 1.7.0, o menu dá mais espaço às tabelas e mantém os ícones no computador. O navegador guarda a preferência.
+**Menu recolhível** — Na versão 1.7.1, o botão antes do título da página recolhe e expande o menu. No computador, os ícones continuam disponíveis. O navegador guarda a preferência.
 
 [![Menu lateral recolhido no cadastro de funcionários fictícios](imagens/sistema-de-ponto/menu-recorte.jpg)](https://raw.githubusercontent.com/kleibercf/kleibercf/main/imagens/sistema-de-ponto/menu.png)
 
@@ -58,7 +58,7 @@ Cada recorte destaca os campos principais para leitura no celular. Toque no reco
 
 [Abrir imagem em tamanho original](https://raw.githubusercontent.com/kleibercf/kleibercf/main/imagens/sistema-de-ponto/fechamento-do-periodo.png)
 
-**Banco de horas** — O RH acompanha os saldos por funcionário, os créditos e débitos lançados e o valor a pagar em folha.
+**Banco de horas** — O RH confere saldos, créditos e débitos em uma tabela no computador. Em telas menores, os valores ficam agrupados por funcionário para facilitar a leitura sem rolagem horizontal.
 
 [![Saldos fictícios do período, valores a pagar, débito e lançamento de crédito](imagens/sistema-de-ponto/banco-de-horas-recorte.jpg)](https://raw.githubusercontent.com/kleibercf/kleibercf/main/imagens/sistema-de-ponto/banco-de-horas.png)
 
